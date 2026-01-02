@@ -1,0 +1,46 @@
+#fname{
+    padding-right: 60px;
+}
+#mname{
+    padding-right: 60px;
+}
+#lname{
+    padding-right: 60px;
+}
+#mail{
+    padding-right: 60px;
+}
+#phno{
+    padding-right: 60px;
+}
+
+
+#submit{
+    margin-bottom: 50px;
+    margin-left: 100px;
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+form{
+    background-color: #eef4fb;
+    font-family: "Libre Baskerville",sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    /* min-height: 100vh; */
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 40px;
+    width: 500px;
+}
+
+header h1 {
+        justify-content: center;
+        text-align:center;
+        margin-top: 0;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 30px;
+    }

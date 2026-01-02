@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 style = "color: maroon;">
+            REGISTRATION FORM
+        </h1>
+    </header>
+    <br>
+    <br>
+    <main>
+        <section>
+            <form>
+                <label for="fname">FIRST NAME</label>
+                <input type="text" id="fname" required>
+                <br>
+                <br>
+                <label for="mname">MIDDLE NAME</label>
+                <input type="text" id="mname" >
+                <br>
+                <br>
+                <label for="lname">LAST NAME</label>
+                <input type="text" id="lname" required>
+                <br><br>
+                <label for="mail">EMAIL</label>
+                <input type="email"  id="mail" placeholder="example@mail.com" required>
+                <br><br>
+                <label for="phno">PHONE NUMBER</label>
+                <input type="tel" id="phno" pattern="\d{10}" required>
+                <br><br>
+                <div><label for="gender">GENDER</label>
+                <input type="radio" id="male" name="gender">
+                <label for="male">MALE</label>
+                
+                
+                <input type="radio" id="female" name="gender">
+                <label for="female">FEMALE</label>
+                </div>
+                <BR></BR>
+                <label for="dept">DEPARTMENT</label>
+                
+                <select id="department" name="department" required>
+                <option value="">-- Select Department --</option>
+                <option value="cse">Computer Science & Engineering</option>
+                <option value="ece">Electronics & Communication Engineering</option>
+                <option value="eee">Electrical & Electronics Engineering</option>
+                <option value="mech">Mechanical Engineering</option>
+                <option value="civil">Civil Engineering</option>
+                </select>
+
+                <br><br>
+                <label for="year">YEAR</label>
+
+                <select name="year" id="year" required>
+                    <option value="">---Year of Study---</option>
+                    <option value="1st">1st Year</option>
+                    <option value="2nd">2nd Year</option>
+                    <option value="3rd">3rd Year</option>
+                    <option value="4th">4th Year</option>
+                </select>
+
+                <br><br>
+                <label for="events">EVENTS</label>
+                <div>
+                <input type="checkbox" id="ai workshop" name="events" value="AI WORKSHOP">
+                <label for="ai workshop">AI WORKSHOP</label></div>
+                <div><input type="checkbox" id="uiux" name="events" value="uiux">
+                <label for="uiux">UI/UX TRAINING</label></div>
+                <div><input type="checkbox" name="events" id="data analytics" value="data analytics">
+                <label for="data analytics">DATA ANALYTICS WORKSHOP</label></div>
+                <div><label><input type="checkbox" name="events[]" value="hackathon"> HACKATHON</label></div>
+                <br><br>
+                <button  id = "submit" type = "submit">SUBMIT</button>
+
+
+
+
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>
